@@ -1,0 +1,102 @@
+---
+title: Production Possibility Frontiers
+section: "1.1 Introduction to Economics"
+sectionSlug: "1-1"
+order: 4
+---
+
+import { PPCGraph } from '@/components/graphs/PPCGraph'
+import { ConceptCheck } from '@/components/interactive/ConceptCheck'
+
+# Production Possibility Frontiers
+
+The **production possibility frontier** (PPF), also called the production possibility curve (PPC), is one of the most important models in economics. It illustrates the maximum combinations of two goods that an economy can produce when all its resources are used fully and efficiently.
+
+## The shape of the PPC
+
+The PPC is typically drawn as a **concave curve** (bowed outward from the origin). This shape reflects the **law of increasing opportunity cost**: as an economy shifts more and more resources toward producing one good, the opportunity cost of each additional unit increases.
+
+Why does this happen? Not all resources are equally suited to producing both goods. When an economy first shifts production toward consumer goods, it reassigns workers and capital that are relatively *better* suited to consumer goods and relatively *worse* suited to capital goods. As the shift continues, it must reassign workers who are increasingly specialised in capital goods production — meaning more capital goods must be given up for each additional unit of consumer goods. Hence the increasing slope.
+
+> If the PPC were a straight line, all resources would be equally productive in both uses — a simplifying assumption sometimes made for introductory analysis.
+
+## Movements along vs shifts of the curve
+
+There is a critical distinction between two types of change:
+
+**Movement along the PPC** — this represents a reallocation of existing resources. Producing more of one good means producing less of another. The economy stays on the same frontier; no new resources or technology have been added.
+
+**Shift of the PPC** — this represents a change in the economy's productive *capacity*. The entire curve moves. If it shifts outward, the economy can now produce more of both goods — this is **economic growth**. If it shifts inward, productive capacity has fallen.
+
+## What causes a shift?
+
+The PPC shifts outward when there is an increase in the quantity or quality of productive resources:
+- **Improvements in technology** — the same inputs produce more output
+- **Growth in the workforce** — more labour available
+- **Capital investment** — accumulation of machinery and infrastructure
+- **Discovery of natural resources** — e.g. a new oil field
+- **Improvements in human capital** — better education and training raising labour productivity
+
+The PPC shifts inward when productive capacity falls:
+- **War or natural disaster** — destruction of capital and infrastructure
+- **Emigration** — loss of skilled workers
+- **Depletion of natural resources**
+- **Disease reducing the effective labour force**
+
+## Capital vs consumer goods: a long-run trade-off
+
+A classic application of the PPC is the choice between **consumer goods** (providing immediate satisfaction — food, clothing, entertainment) and **capital goods** (machinery, infrastructure — inputs into future production).
+
+An economy that allocates more resources to capital goods today will grow faster in the future, because capital investment increases productive capacity. This means its PPC will shift further outward over time. An economy that focuses entirely on current consumption at the expense of investment will have a smaller future PPC.
+
+This trade-off between present and future consumption is one of the most fundamental in macroeconomics.
+
+<PPCGraph />
+
+Switch to **"Shift curve" mode** to see economic growth (outward shift) and a disaster scenario (inward shift). The dashed ghost curve shows the original position so you can see clearly how productive capacity has changed.
+
+## Efficiency and inefficiency
+
+| Point | Interpretation |
+|---|---|
+| On the PPC | Productively efficient — all resources fully employed in best use |
+| Inside the PPC | Productively inefficient — unemployment, spare capacity, or misallocation |
+| Outside the PPC | Currently unattainable — exceeds current resource limits |
+
+**Productive efficiency** means the economy cannot produce more of one good without producing less of another. It does not tell us *which* point on the PPC is best — that depends on normative questions about what the economy *should* produce. The point on the PPC that best reflects society's preferences is the **allocatively efficient** point.
+
+<ConceptCheck questions={[
+  {
+    question: "An economy moves from a point inside its PPC to a point on the curve. What does this represent?",
+    options: [
+      "Economic growth caused by new technology",
+      "A reduction in productive capacity",
+      "An improvement in productive efficiency — previously idle resources are now fully employed",
+      "A shift in consumer preferences"
+    ],
+    correct: 2,
+    explanation: "Moving from inside to on the curve does not represent a shift in the PPC — the frontier has not moved. It means the economy has become more productively efficient by making use of previously idle or misallocated resources."
+  },
+  {
+    question: "Why is the PPC typically drawn as a concave (bowed-out) curve rather than a straight line?",
+    options: [
+      "Because economists always use curves instead of straight lines",
+      "To reflect the law of increasing opportunity cost — resources are not equally suited to producing both goods",
+      "Because straight lines are too simple to represent a real economy",
+      "To show that both goods must always increase together"
+    ],
+    correct: 1,
+    explanation: "The concave shape reflects that resources are not perfectly interchangeable. As production shifts toward one good, increasingly specialised resources must be reassigned, raising the opportunity cost of each additional unit."
+  },
+  {
+    question: "An economy that prioritises capital goods production today over consumer goods production is most likely to experience which of the following?",
+    options: [
+      "A lower standard of living in the long run",
+      "An inward shift of the PPC in the future",
+      "Slower economic growth than an economy focused on consumer goods",
+      "A faster outward shift of the PPC in the future"
+    ],
+    correct: 3,
+    explanation: "Capital goods are inputs into future production. Higher investment in capital today increases productive capacity, leading to a larger outward shift of the PPC over time — at the cost of lower current consumption."
+  }
+]} />

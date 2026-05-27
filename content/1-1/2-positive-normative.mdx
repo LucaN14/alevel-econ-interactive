@@ -1,0 +1,77 @@
+---
+title: Positive and Normative Statements
+section: "1.1 Introduction to Economics"
+sectionSlug: "1-1"
+order: 2
+---
+
+import { PositiveNormativeClassifier } from '@/components/interactive/PositiveNormativeClassifier'
+import { ConceptCheck } from '@/components/interactive/ConceptCheck'
+
+# Positive and Normative Statements
+
+One of the most important distinctions in economics is between **positive** and **normative** statements. Confusing the two is a common source of misunderstanding in economic debates — including in public policy discussions and the media.
+
+## Positive statements
+
+A **positive statement** is one that can in principle be tested against evidence. It describes what *is*, *was*, or *will be* — a factual claim about the world. Whether the claim turns out to be true or false is a separate question; what matters is that it is testable.
+
+Examples of positive statements:
+- "When the price of petrol rises, demand for electric vehicles increases."
+- "An increase in the money supply tends to raise the price level."
+- "Countries with higher levels of education have higher GDP per capita."
+
+These claims can all be investigated using data. Economists might disagree about whether they are correct, but they agree on how to test them.
+
+## Normative statements
+
+A **normative statement** incorporates a **value judgement** — it expresses an opinion about what *should* be, or what is good or bad. Normative statements cannot be resolved by evidence alone, because they depend on underlying values about which reasonable people disagree.
+
+Examples of normative statements:
+- "The government should redistribute income from rich to poor."
+- "It is wrong to prioritise economic growth over environmental protection."
+- "Free healthcare is a right, not a privilege."
+
+These statements reflect ethical and political positions. Two people who agree on all the relevant facts can still disagree on normative questions, because they hold different values.
+
+## Why does the distinction matter?
+
+In economics and policy, mixing up positive and normative statements leads to confused debates. Someone might argue, "the evidence shows that rent controls reduce housing supply" (positive) as if it settles the question of whether rent controls are desirable (normative). But the policy conclusion also depends on value judgements: how much weight do we give to affordability for tenants versus the long-run supply response?
+
+Good economic analysis involves:
+1. Establishing the positive facts as clearly as possible
+2. Being explicit about the normative value judgements that inform policy recommendations
+3. Recognising that economists can provide evidence on trade-offs, but cannot determine what society *should* value
+
+## Value judgements in economic policy
+
+Virtually every area of economic policy involves normative judgements. Taxation policy reflects value judgements about fairness and the proper role of government. Environmental policy requires weighing the welfare of future generations against present consumption. Even the choice of which economic indicator to prioritise — GDP growth, inequality, employment — reflects normative assumptions.
+
+This does not mean economics is simply a matter of opinion. The positive analysis — understanding what will happen under different policies — is crucial for making good decisions. But it operates within a framework of values that economics itself cannot determine.
+
+<PositiveNormativeClassifier />
+
+<ConceptCheck questions={[
+  {
+    question: "Which of the following is a normative economic statement?",
+    options: [
+      "A 1% increase in interest rates reduces consumer borrowing by approximately 3%",
+      "The government ought to prioritise reducing inequality over increasing GDP",
+      "The UK's national debt is currently above 100% of GDP",
+      "Higher inflation tends to reduce the real value of savings"
+    ],
+    correct: 1,
+    explanation: "\"Ought to prioritise\" is a value judgement about what the government should do — this is normative. The other options are all factual claims that can in principle be tested with data."
+  },
+  {
+    question: "Two economists both agree that a minimum wage increase will reduce employment by 1–2%. They still disagree about whether the minimum wage should be raised. Which statement best explains this?",
+    options: [
+      "One of the economists must be using incorrect data",
+      "They must disagree about the positive facts",
+      "They may hold different normative views about the trade-off between higher wages for some and job losses for others",
+      "Economics cannot say anything about minimum wages"
+    ],
+    correct: 2,
+    explanation: "Agreement on positive facts does not settle normative questions. Whether the wage gain for those who keep their jobs outweighs the job losses for others is a value judgement — different people can reach different conclusions even from the same evidence."
+  }
+]} />

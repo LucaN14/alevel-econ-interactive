@@ -1,0 +1,118 @@
+---
+title: Price, Income and Cross Elasticities of Demand
+section: "1.2 How Markets Work"
+sectionSlug: "1-2"
+order: 2
+---
+
+import { ElasticityGraph } from '@/components/graphs/ElasticityGraph'
+import { ConceptCheck } from '@/components/interactive/ConceptCheck'
+
+# Price, Income and Cross Elasticities of Demand
+
+**Elasticity** measures the **responsiveness** of one variable to a change in another. In demand analysis, three elasticities are important: how demand responds to changes in the good's own price (PED), to changes in consumer income (YED), and to changes in the price of another good (XED).
+
+## Price Elasticity of Demand (PED)
+
+**PED** measures the responsiveness of quantity demanded to a change in the good's own price.
+
+**PED = (% change in quantity demanded) ÷ (% change in price)**
+
+Because of the law of demand, PED is always **negative** — price and quantity demanded move in opposite directions. In practice, economists often discuss the absolute value |PED|.
+
+### Interpreting PED values
+
+| Value | Description |
+|---|---|
+| PED absolute value above 1 | Elastic — quantity demanded is responsive to price changes |
+| PED absolute value equals 1 | Unitary elastic — a 1% price rise causes exactly a 1% fall in quantity demanded |
+| PED absolute value below 1 | Inelastic — quantity demanded is relatively unresponsive to price changes |
+| PED absolute value equals 0 | Perfectly inelastic — quantity demanded does not change at all when price changes |
+| PED absolute value approaches infinity | Perfectly elastic — consumers will buy any quantity at the current price but nothing above it |
+
+### Determinants of PED
+
+- **Number and closeness of substitutes** — the more substitutes, the more elastic demand. Petrol as a category is inelastic; Shell petrol at a specific forecourt is highly elastic (you can easily switch to the BP next door).
+- **Necessity vs luxury** — necessities (insulin, salt) tend to be price inelastic; luxuries (designer handbags, foreign holidays) tend to be price elastic.
+- **Proportion of income spent** — goods that take up a large share of income tend to be more elastic; small purchases (a box of matches) are inelastic.
+- **Time horizon** — demand is more elastic in the long run. After a petrol price rise, you cannot immediately change your car; over years, you can switch to an electric vehicle.
+- **Addiction or habit** — addictive goods (cigarettes) tend to be price inelastic.
+
+### PED and total revenue
+
+The relationship between PED and **total revenue (TR = P × Q)** is important for firms' pricing decisions:
+
+- **Elastic demand**: a price rise reduces TR, because the fall in quantity more than offsets the higher price. To raise TR, cut prices.
+- **Inelastic demand**: a price rise increases TR, because the fall in quantity is proportionally smaller. Firms with inelastic demand (e.g. utilities, pharmaceuticals) can raise prices to increase revenue.
+- **Unitary elastic**: a price change leaves TR unchanged.
+
+<ElasticityGraph />
+
+Use the **steepness slider** to make the demand curve flatter (elastic) or steeper (inelastic). The shaded rectangle shows total revenue (P × Q). Watch how TR changes as you move the price slider — notice how a price rise increases TR when demand is inelastic but decreases it when demand is elastic. Try the presets for a clear comparison.
+
+## Income Elasticity of Demand (YED)
+
+**YED** measures the responsiveness of quantity demanded to a change in consumer income.
+
+**YED = (% change in quantity demanded) ÷ (% change in income)**
+
+### Interpreting YED values
+
+- **YED > 0**: a **normal good** — demand rises as income rises
+  - **0 < YED < 1**: income inelastic normal good (necessities — food, basic clothing)
+  - **YED > 1**: income elastic or **luxury good** (foreign holidays, high-end cars) — demand rises proportionally more than income
+- **YED < 0**: an **inferior good** — demand falls as income rises (budget brands, bus travel for some)
+
+YED is particularly important for businesses forecasting demand during economic booms and recessions. Luxury goods firms see demand collapse in downturns (high positive YED); budget retailers may actually see demand rise (negative YED).
+
+## Cross Elasticity of Demand (XED)
+
+**XED** measures the responsiveness of quantity demanded for one good to a change in the price of another good.
+
+**XED(A,B) = (% change in quantity demanded of good A) ÷ (% change in price of good B)**
+
+### Interpreting XED values
+
+- **XED > 0**: goods A and B are **substitutes** — if B's price rises, demand for A rises
+- **XED < 0**: goods A and B are **complements** — if B's price rises, demand for A falls
+- **XED = 0**: the goods are unrelated
+
+The magnitude of XED indicates how close the relationship is. A XED of +0.05 between two goods suggests they are weak substitutes; a XED of +2.8 suggests they are very close substitutes (as in petrol brands at competing forecourts).
+
+XED is useful for market definition (are two goods in the same market?) and for competitive strategy (how much does a rival's price cut affect my sales?).
+
+<ConceptCheck questions={[
+  {
+    question: "A 5% rise in the price of a good causes a 10% fall in quantity demanded. What is the PED, and what does this imply for total revenue?",
+    options: [
+      "PED = -2; total revenue will fall as price rises",
+      "PED = -0.5; total revenue will rise as price rises",
+      "PED = -2; total revenue will rise as price rises",
+      "PED = -0.5; total revenue will fall as price rises"
+    ],
+    correct: 0,
+    explanation: "PED = (-10%) / (+5%) = -2. |PED| = 2 > 1, so demand is elastic. When demand is elastic, a price rise causes a proportionally larger fall in quantity, so total revenue (P × Q) falls."
+  },
+  {
+    question: "The YED for foreign holidays is estimated at +2.5. What does this tell us?",
+    options: [
+      "Foreign holidays are an inferior good — demand falls as income rises",
+      "Foreign holidays are a necessity with income-inelastic demand",
+      "Foreign holidays are a luxury good — demand rises proportionally more than income",
+      "The price of foreign holidays is rising faster than income"
+    ],
+    correct: 2,
+    explanation: "A YED of +2.5 means a 1% rise in income leads to a 2.5% rise in demand. Since YED > 1, foreign holidays are a luxury (income-elastic normal) good. This is consistent with foreign travel being something consumers cut first in a recession and expand significantly when income grows."
+  },
+  {
+    question: "The XED between Pepsi and Coca-Cola is estimated at +0.8. Which of the following is the correct interpretation?",
+    options: [
+      "They are complements — a rise in Coca-Cola's price causes a fall in demand for Pepsi",
+      "They are substitutes — a rise in Coca-Cola's price causes an increase in demand for Pepsi",
+      "They are unrelated goods",
+      "A fall in Pepsi's price causes a rise in demand for Coca-Cola"
+    ],
+    correct: 1,
+    explanation: "A positive XED indicates substitutes. Here, if Coca-Cola's price rises by 1%, demand for Pepsi rises by 0.8%. Consumers switch from the now-more-expensive Coca-Cola to Pepsi. The relationship is fairly close but not perfect (XED < 1 suggests there is still brand loyalty)."
+  }
+]} />

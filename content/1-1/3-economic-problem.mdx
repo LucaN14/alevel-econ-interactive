@@ -1,0 +1,81 @@
+---
+title: The Economic Problem
+section: "1.1 Introduction to Economics"
+sectionSlug: "1-1"
+order: 3
+---
+
+import { PPCGraph } from '@/components/graphs/PPCGraph'
+import { ConceptCheck } from '@/components/interactive/ConceptCheck'
+
+# The Economic Problem
+
+The fundamental problem that drives all of economics is simple to state: **human wants are unlimited, but the resources available to satisfy them are finite**. This tension — between unlimited wants and scarce resources — is called the **economic problem**, or the **problem of scarcity**.
+
+## Scarcity
+
+**Scarcity** does not mean rarity in the everyday sense. Water is scarce economically even though it exists in vast quantities, because the resources required to purify and deliver it are limited. Scarcity is about the relationship between wants and the resources available to satisfy them — not about absolute quantity.
+
+Because resources are scarce, every society must make choices. The economic problem forces three fundamental questions:
+- **What to produce?** Given limited resources, which goods and services should be made?
+- **How to produce?** Which combination of land, labour, and capital should be used?
+- **For whom to produce?** Who receives the output that is produced?
+
+Different economic systems answer these questions differently. A **free market economy** relies on the price mechanism. A **command economy** has the government make these decisions centrally. A **mixed economy** combines both.
+
+## Factors of production
+
+Resources used in production are grouped into four **factors of production**:
+
+- **Land** — all natural resources: farmland, oil, timber, water. The payment for land is **rent**.
+- **Labour** — human effort, both physical and mental. The payment for labour is **wages**.
+- **Capital** — man-made resources used to produce other goods: machinery, buildings, tools. The payment for capital is **interest**.
+- **Enterprise** — the skill of organising the other three factors to produce goods and services, and the willingness to bear risk. The payment for enterprise is **profit**.
+
+### Renewable vs non-renewable resources
+
+Land includes both **renewable** and **non-renewable** resources. Renewable resources, such as solar energy, timber (if responsibly managed), and fish stocks, can replenish over time. Non-renewable resources — coal, oil, natural gas — are depleted permanently once used. The economic problem is especially acute for non-renewable resources, where scarcity increases over time as stocks are used up.
+
+## Opportunity cost
+
+Because resources are scarce, choosing to use them in one way means they cannot be used in another. The **opportunity cost** of any decision is the value of the next best alternative foregone.
+
+Opportunity cost is not just the money spent — it is the real value of what is given up. If a student spends an evening revising economics instead of working a part-time job, the opportunity cost is the wages they could have earned (not the cost of the textbook).
+
+Opportunity cost applies at every level of the economy:
+- **Consumers** who spend income on a holiday forgo saving or buying other goods
+- **Firms** that invest in new machinery forgo dividends to shareholders
+- **Governments** that build a new hospital forgo spending the same funds on roads or defence
+
+The production possibility curve, which we explore below and in the next chapter, makes the concept of opportunity cost visual and precise.
+
+<PPCGraph />
+
+The interactive diagram above shows a production possibility curve (PPC) for an economy choosing between consumer goods (horizontal axis) and capital goods (vertical axis). In **"Move along curve" mode**, drag the point to see how producing more of one good requires giving up some of the other. This trade-off is the opportunity cost made visible.
+
+Points **on** the curve represent **productive efficiency** — all resources are being used fully and in the best possible way. A point **inside** the curve represents **productive inefficiency** — some resources are idle or misallocated. A point **outside** the curve is currently **unattainable** — the economy does not have enough resources to produce that combination.
+
+<ConceptCheck questions={[
+  {
+    question: "A government allocates £5 billion to build a new motorway. The next best alternative use of the funds was investment in renewable energy. What is the opportunity cost of the motorway?",
+    options: [
+      "£5 billion in money terms",
+      "The renewable energy investment that was foregone",
+      "The jobs created by the motorway construction",
+      "The future maintenance costs of the motorway"
+    ],
+    correct: 1,
+    explanation: "Opportunity cost is the value of the next best alternative foregone — in this case, the renewable energy investment that will not be made. The £5 billion is the accounting cost, not the opportunity cost."
+  },
+  {
+    question: "Which of the following best describes a point inside the production possibility curve?",
+    options: [
+      "The economy is producing the maximum possible output",
+      "The economy is using resources efficiently",
+      "The economy is producing less than its potential — resources are idle or misallocated",
+      "The economy has achieved economic growth"
+    ],
+    correct: 2,
+    explanation: "A point inside the PPC means the economy is not using all its productive capacity — there is unemployment, spare capacity, or resource misallocation. It does not represent the most efficient use of available resources."
+  }
+]} />

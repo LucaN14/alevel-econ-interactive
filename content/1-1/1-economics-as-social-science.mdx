@@ -1,0 +1,102 @@
+---
+title: Economics as a Social Science
+section: "1.1 Introduction to Economics"
+sectionSlug: "1-1"
+order: 1
+---
+
+import { ScenarioStepper } from '@/components/interactive/ScenarioStepper'
+import { ConceptCheck } from '@/components/interactive/ConceptCheck'
+
+# Economics as a Social Science
+
+Economics is the social science that studies how individuals, firms, and governments make decisions about the allocation of scarce resources. Unlike the natural sciences, economics cannot rely on controlled laboratory experiments to test its theories. Instead, economists build **models** — simplified representations of reality — to analyse how the economy behaves.
+
+## What is an economic model?
+
+A model is an abstraction. It captures the most important features of a situation while ignoring less relevant detail. A map is a useful analogy: a map of the London Underground does not show every street, building, or physical distance accurately — but it captures exactly the information you need to navigate the network. Economic models work the same way.
+
+Models allow economists to make **predictions** about how people and markets will respond to changes in conditions. The demand curve, for example, is a model that predicts how the quantity of a good demanded changes as its price changes.
+
+## Assumptions and ceteris paribus
+
+Every economic model rests on a set of **assumptions** — simplifying statements that make the model tractable. One of the most important tools economists use is the Latin phrase **ceteris paribus**, meaning "all other things being equal" or "all other things held constant."
+
+When economists say demand falls as price rises, they are making a ceteris paribus statement: *assuming income, tastes, and the prices of other goods are unchanged*, a rise in price will cause quantity demanded to fall. If multiple things change simultaneously, the outcome depends on which effect dominates, and the simple prediction breaks down.
+
+The use of ceteris paribus is not a weakness — it is a necessary discipline. It allows economists to isolate the effect of one variable at a time, just as a scientist in a laboratory would change only one condition in an experiment.
+
+## Why can't economists run controlled experiments?
+
+In physics, a scientist can set up two identical experiments, change one variable, and observe the difference. This is very difficult in economics. You cannot run the UK economy twice — once with a policy, once without — and compare the results. Economies are complex social systems made up of millions of interacting decisions.
+
+This is what makes economics a **social** science: it studies human behaviour and social institutions, not atoms or chemicals. Human behaviour is influenced by expectations, habits, culture, and institutions, all of which are difficult to hold constant or measure precisely.
+
+Economists use several strategies to get around this:
+- **Natural experiments** — using real-world events that create comparison groups (e.g. one region gets a policy, a similar region does not)
+- **Econometrics** — statistical techniques to control for confounding variables using observational data
+- **Laboratory experiments** — used in behavioural economics, though critics argue the artificial setting limits applicability
+
+Despite these limitations, economic models have proved remarkably useful. They are the foundation of government policy, business strategy, and much of our understanding of social organisation.
+
+<ScenarioStepper
+  title="Ceteris Paribus in Action"
+  steps={[
+    {
+      label: "Baseline",
+      description: "Consider the demand for coffee. Many factors influence how much coffee people buy: the price of coffee, consumer income, the price of tea, tastes, and expectations. Right now, all factors are at their baseline levels.",
+      variable: undefined
+    },
+    {
+      label: "Price rises",
+      description: "We now change only one thing: the price of coffee rises. Ceteris paribus — holding income, tastes, and other prices constant — we predict that quantity demanded falls. This is the law of demand at work.",
+      variable: "Price of coffee",
+      value: "rises",
+      held: ["Income", "Price of tea", "Tastes", "Expectations"]
+    },
+    {
+      label: "Income changes",
+      description: "Now reset the price but raise consumer income. Ceteris paribus — holding price and other factors constant — we predict that demand for coffee (a normal good) increases. The demand curve shifts right.",
+      variable: "Consumer income",
+      value: "rises",
+      held: ["Price of coffee", "Price of tea", "Tastes"]
+    },
+    {
+      label: "Both change",
+      description: "If both price and income change simultaneously, the outcome is unclear. The price rise reduces quantity demanded; the income rise increases it. Which effect dominates depends on the size of each change — this is why ceteris paribus analysis is essential for clear thinking.",
+      variable: "Price and Income",
+      value: "both change"
+    }
+  ]}
+/>
+
+## Value judgements and economic policy
+
+Economics distinguishes between two types of statements. **Positive statements** are objective and testable — "a minimum wage of £11 reduces employment by 2%" is either true or false, and we can gather evidence to find out. **Normative statements** incorporate value judgements — "the government should raise the minimum wage" reflects a preference about what is desirable, not just what is.
+
+Good economic analysis tries to keep these separate. The economist's job is to identify trade-offs and consequences clearly; deciding which trade-off to accept is ultimately a political and ethical judgement.
+
+<ConceptCheck questions={[
+  {
+    question: "Which of the following best describes why economists use ceteris paribus?",
+    options: [
+      "To admit that their models are too simple to be useful",
+      "To isolate the effect of one variable while holding others constant",
+      "To suggest that all economic variables move together",
+      "To avoid making predictions about the real world"
+    ],
+    correct: 1,
+    explanation: "Ceteris paribus is a methodological tool that allows economists to analyse one variable at a time — just as a scientist holds experimental conditions constant. It does not mean the model is unrealistic, but rather that it is analytically rigorous."
+  },
+  {
+    question: "Which of the following is the main reason economics is considered a social science rather than a natural science?",
+    options: [
+      "Economists never use mathematics",
+      "Economic theories cannot be tested using any form of evidence",
+      "Economics studies human behaviour and social institutions, which are harder to control than physical phenomena",
+      "Economic models always produce perfectly accurate predictions"
+    ],
+    correct: 2,
+    explanation: "Economics is a social science because it studies human decisions and social institutions. Unlike atoms or chemicals, human behaviour is influenced by expectations, culture, and judgement, which cannot be held constant the way laboratory conditions can."
+  }
+]} />

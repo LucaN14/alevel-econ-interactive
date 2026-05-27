@@ -1,0 +1,103 @@
+---
+title: Supply
+section: "1.2 How Markets Work"
+sectionSlug: "1-2"
+order: 3
+---
+
+import { SupplyDemandGraph } from '@/components/graphs/SupplyDemandGraph'
+import { ConceptCheck } from '@/components/interactive/ConceptCheck'
+
+# Supply
+
+**Supply** is the quantity of a good or service that producers are **willing and able** to offer for sale at each possible price over a given time period. Like demand, both conditions must hold.
+
+## The law of supply
+
+The **law of supply** states that, ceteris paribus, as the price of a good rises, the quantity supplied increases; and as price falls, quantity supplied falls. The relationship between price and quantity supplied is therefore **positive** (direct).
+
+Why? At higher prices, existing firms earn more profit and are willing to supply more. Higher prices also attract new firms into the market. Conversely, at lower prices, marginal producers may find it unprofitable to continue and exit the market.
+
+## The supply curve
+
+The supply curve plots price (vertical axis) against quantity supplied (horizontal axis) and slopes **upward** from left to right. This positive slope reflects the law of supply.
+
+Like the demand curve, the supply curve is drawn ceteris paribus — all factors other than the good's own price are held constant.
+
+## Movement along vs shift of the supply curve
+
+**Movement along the supply curve** — caused by a change in the **price of the good itself**. The supply curve does not shift; you read off a different point.
+
+**Shift of the supply curve** — caused by a change in any factor *other than* the good's own price. The entire curve moves left (supply falls) or right (supply increases).
+
+## The six conditions of supply (non-price determinants)
+
+**C — Costs of production**
+The most important determinant. If input costs rise — wages, raw materials, energy — each unit becomes more expensive to produce. Supply shifts left. If costs fall, supply shifts right.
+
+**T — Technology**
+Improvements in technology raise productivity: the same inputs produce more output. This reduces unit costs and shifts supply right.
+
+**S — Subsidies**
+A government subsidy paid to producers reduces their effective production cost. This shifts supply right — producers are willing to supply more at each price.
+
+**T — Taxes (indirect)**
+A per-unit tax (excise duty) raises production costs. This shifts supply left — from the producer's perspective, each unit costs more to supply.
+
+**R — Related goods**
+If the price of an alternative good that uses the same resources rises, producers may switch production to that good, reducing supply of the original good. For example, if wheat prices rise, a farmer may switch land from barley to wheat, reducing barley supply.
+
+**E — Expectations**
+If producers expect prices to rise in the future, they may withhold supply now — reducing current supply. Oil producers, for example, respond strongly to price expectations.
+
+**N — Number of firms**
+More firms in the market means more supply (rightward shift). Fewer firms (e.g. following bankruptcies or mergers) means less supply.
+
+## Bringing supply and demand together
+
+Markets reach **equilibrium** where quantity supplied equals quantity demanded. At this price, the market clears — there is no excess supply or excess demand. The graph below shows both curves and allows you to apply supply-side scenarios to see how equilibrium adjusts.
+
+<SupplyDemandGraph />
+
+Try the supply-side scenarios — **input costs fall**, **technology improves**, **subsidy granted**, and **tax imposed** — and observe how the supply curve shifts and how the new equilibrium price and quantity differ from the original. The ghost curve marks the original position.
+
+## Why the supply curve might be flat or steep
+
+Like demand, the responsiveness of quantity supplied to price changes varies. **Price elasticity of supply (PES)** measures this:
+
+**PES = (% change in quantity supplied) ÷ (% change in price)**
+
+PES is always **positive** (price and quantity move in the same direction for supply).
+
+Key determinants of PES:
+- **Spare productive capacity** — if firms have spare capacity, they can raise output quickly in response to price rises → elastic supply
+- **Time horizon** — supply is more elastic in the long run, as firms can build new capacity
+- **Ability to store stock** — if goods can be stored, supply is more flexible
+- **Factor mobility** — if labour and capital can be quickly redirected, supply is more elastic
+
+Agricultural goods tend to have inelastic short-run supply (crops take a season to grow); manufactured goods can be more elastic (output can be adjusted more quickly).
+
+<ConceptCheck questions={[
+  {
+    question: "A government imposes a new tax of £2 per unit on producers of a good. What happens to the supply curve?",
+    options: [
+      "It shifts right — producers can now earn more revenue per unit",
+      "There is a movement along the supply curve",
+      "It shifts left — the tax increases production costs for all units",
+      "The supply curve becomes perfectly inelastic"
+    ],
+    correct: 2,
+    explanation: "A per-unit tax acts like an increase in production costs — at every price level, producers receive less net revenue per unit, so they are willing to supply less. The supply curve shifts to the left. This is a shift, not a movement, because the tax affects supply at all prices."
+  },
+  {
+    question: "Which of the following would cause the supply curve for smartphones to shift to the right?",
+    options: [
+      "A rise in consumer income",
+      "A fall in the price of silicon chips used in production",
+      "A rise in the market price of smartphones",
+      "A fall in the number of smartphone manufacturers"
+    ],
+    correct: 1,
+    explanation: "Silicon chips are an input into smartphone production. A fall in their price reduces the cost of production, making it more profitable to supply at each price level — supply shifts right. A rise in the market price of smartphones causes movement along the curve, not a shift."
+  }
+]} />

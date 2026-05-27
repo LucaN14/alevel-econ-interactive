@@ -1,0 +1,101 @@
+---
+title: Demand
+section: "1.2 How Markets Work"
+sectionSlug: "1-2"
+order: 1
+---
+
+import { DemandGraph } from '@/components/graphs/DemandGraph'
+import { ConceptCheck } from '@/components/interactive/ConceptCheck'
+
+# Demand
+
+**Demand** in economics has a precise meaning: it is the *quantity of a good or service that consumers are willing and able to purchase* at each possible price over a given time period. Both conditions — willing *and* able — must be satisfied. Wanting something you cannot afford is not demand in the economic sense.
+
+## The law of demand
+
+The **law of demand** states that, ceteris paribus, as the price of a good rises, the quantity demanded falls; and as price falls, quantity demanded rises. The relationship between price and quantity demanded is therefore **inverse** (negative).
+
+Two mechanisms explain this:
+- **The substitution effect** — as the price of a good rises, it becomes more expensive relative to alternatives. Consumers substitute away toward cheaper substitutes.
+- **The income effect** — a price rise reduces the consumer's real purchasing power. They effectively have less income to spend, so they buy less of the now-pricier good.
+
+## The demand curve
+
+The demand curve plots the relationship between price (on the vertical axis) and quantity demanded (on the horizontal axis). It slopes downward from left to right, consistent with the law of demand.
+
+**Important:** the demand curve shows the relationship at a given moment, holding all other factors constant (ceteris paribus). It answers the question: "if only price changes, how does quantity demanded respond?"
+
+## Movement along vs shift of the demand curve
+
+This distinction is critical and frequently tested at A Level:
+
+**Movement along the demand curve** — caused by a change in the **price** of the good itself. The demand curve does not move; you simply read off a different point.
+
+**Shift of the demand curve** — caused by a change in any factor *other than* the price of the good. The entire curve moves left or right.
+
+## The six conditions of demand (the non-price determinants)
+
+A useful mnemonic is **PIRATES** — though what matters is understanding the mechanism behind each:
+
+**P — Prices of related goods**
+- *Substitutes* — goods that can replace each other (butter and margarine, Coke and Pepsi). If the price of a substitute rises, consumers switch to this good, shifting demand right.
+- *Complements* — goods consumed together (cars and petrol, printers and ink). If the price of a complement rises, demand for this good falls, shifting demand left.
+
+**I — Income**
+- For **normal goods** (most goods), rising income shifts demand right — consumers can afford more.
+- For **inferior goods** (e.g. supermarket own-brand products, bus travel), rising income shifts demand *left* — consumers switch to preferred alternatives as income rises.
+
+**R — Real incomes (distributional effects)** — sometimes treated separately: who receives income matters, not just the aggregate level.
+
+**A — Advertising and tastes** — changes in consumer preferences, driven by advertising, fashion, health trends, or social influence, shift demand. A successful advertising campaign shifts demand right; a health scare shifts it left.
+
+**T — Technology** — in some contexts, new technology creates entirely new goods or raises the productivity of complements, affecting demand.
+
+**E — Expectations** — if consumers expect prices to rise in the future, they may buy now, shifting current demand right. Expectations of economic recession can shift demand left.
+
+**S — Size of the population** — a larger population means more potential buyers and higher demand. Changes in demographics (age structure, migration) also matter.
+
+## Diminishing marginal utility
+
+Underlying the law of demand is the principle of **diminishing marginal utility**: each additional unit of a good consumed provides less extra satisfaction (utility) than the previous unit. The first cup of coffee in the morning may be highly valued; the fourth is worth much less. Because willingness to pay reflects marginal utility, consumers will only buy more units at lower prices.
+
+<DemandGraph />
+
+The graph above shows a demand curve with a supply curve held fixed. Click any scenario in the panel to see how changes in the conditions of demand shift the demand curve and change the equilibrium price and quantity. The dashed ghost curve marks the original position before the shift.
+
+<ConceptCheck questions={[
+  {
+    question: "The price of tea rises significantly. What would we expect to happen to the demand curve for coffee?",
+    options: [
+      "It shifts left, because coffee and tea are complements",
+      "It shifts right, because coffee and tea are substitutes",
+      "There is a movement along the demand curve for coffee",
+      "The demand curve for coffee is unaffected"
+    ],
+    correct: 1,
+    explanation: "Tea and coffee are substitutes — they satisfy a similar want. If the price of tea rises, consumers switch to the relatively cheaper coffee. This is a change in the price of a related good, which shifts the demand curve for coffee to the right."
+  },
+  {
+    question: "Consumer income rises and the demand for a good falls. What type of good is this?",
+    options: [
+      "A normal good",
+      "A luxury good",
+      "An inferior good",
+      "A complement good"
+    ],
+    correct: 2,
+    explanation: "An inferior good is one for which demand falls as income rises. As consumers become wealthier, they substitute away from the inferior good toward preferred alternatives — for example, switching from budget supermarket brands to premium products."
+  },
+  {
+    question: "A bus company raises its fares by 10%. Which of the following describes the correct economic analysis?",
+    options: [
+      "The demand curve for bus travel shifts left",
+      "There is a movement up the demand curve for bus travel",
+      "The supply of bus travel falls",
+      "The demand for bus travel is perfectly inelastic"
+    ],
+    correct: 1,
+    explanation: "A change in the price of a good causes a movement *along* its demand curve, not a shift. Here, the higher fare causes a movement up the demand curve — a contraction in quantity demanded. The curve itself does not move."
+  }
+]} />
